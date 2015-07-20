@@ -1,0 +1,2 @@
+Welcome to the MuseParse wiki!
+This wiki is intended to document the classes used as the go between for MusicXML or any other input and an output format, currently lilypond-> pdf. If you need to read up on the inputs or outputs please look at each project's documentation - both are open and should provide you with plenty of support.
